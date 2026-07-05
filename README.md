@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there! I'm Awantika Shivhare 👋
 
-<!--
-**Avani-86/Avani-86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
-Here are some ideas to get you started:
+## 🎯 About Me
+- 🎓 Final year B.Tech CSE student at KCNIT, Banda
+- 💡 Passionate about Data Analytics & AI
+- 🔭 Currently building AI-powered projects
+- 📊 Love turning raw data into meaningful insights
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- **Languages:** Python, SQL
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Plotly
+- **Tools:** Power BI, Jupyter Notebook, VS Code
+- **Other:** Streamlit, Machine Learning, NLP
+
+## 🚀 My Projects
+| Project | Description | Tools |
+|---|---|---|
+| 🎯 AI Skill Gap Analyzer | AI-powered job market intelligence platform | Python, SQL, NLP, Power BI, Streamlit |
+| 🍽️ Zomato Analysis | Restaurant data analysis web app | Python, Streamlit, ML |
+| 🌫️ AQI Analysis | Air quality index analysis dashboard | Python, Power BI |
+
+## 📫 Contact Me
+- 📧 avanishivhare001@gmail.com
+- 💼 LinkedIn: your_linkedin_url
+
+## 📊 GitHub Stats
+![Awantika's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Avani-86&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Avani-86&layout=compact&theme=radical)
