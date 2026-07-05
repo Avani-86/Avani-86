@@ -28,7 +28,7 @@
 
 ## 📫 Contact Me
 - 📧 avanishivhare001@gmail.com
-- 💼 LinkedIn: your_linkedin_url
+- 💼 https://www.linkedin.com/in/awantika-shivhare-476428415/
 
 ## 📊 GitHub Stats
 ![Awantika's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Avani-86&show_icons=true&theme=radical)
