@@ -8,7 +8,7 @@
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
 ## 🎯 About Me
-- 🎓 Final year B.Tech CSE student at KCNIT, Banda
+- 🎓 Final year B.Tech CSE student at AKTU
 - 💡 Passionate about Data Analytics & AI
 - 🔭 Currently building AI-powered projects
 - 📊 Love turning raw data into meaningful insights
